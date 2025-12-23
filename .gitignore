@@ -1,0 +1,21 @@
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Dataset (KESİNLİKLE GİTMEYECEK)
+PlantVillage/
+plantvillage/
+data/
+
+# Model çıktıları
+plant_ml_app/models/
+*.h5
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Log
+streamlit.log
